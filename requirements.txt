@@ -1,0 +1,15 @@
+# requirements.txt
+# ─────────────────────────────────────────────────────────────
+# Pinned versions tested with the Groq + LiteLLM setup used in
+# all example files (01-06). Install with:
+#
+#     pip install -r requirements.txt
+#
+# Tested on Python 3.10 - 3.13 (CrewAI requires Python <3.14, >=3.10)
+
+crewai[litellm]
+litellm
+crewai-tools
+
+pydantic
+python-dotenv
